@@ -7,6 +7,7 @@ Small, tested scripts and notes for running a Linux VPS. Each folder has its own
 | [monitoring](monitoring/) | Disk and RAM alerts to your phone (ntfy + cron), and how to find out why a server went down |
 | [cloudpanel](cloudpanel/) | Installing CloudPanel safely: hash check, admin before anyone else, first site from the CLI |
 | [lemp-lamp](lemp-lamp/) | LEMP vs LAMP on Debian/Ubuntu: when to pick which, install commands, RAM check |
+| [claude-code](claude-code/) | Claude Code on a VPS: fix for Ctrl+V over SSH from Windows, a CLAUDE.md rules template, safety rules |
 
 Tested on Debian 12 and Ubuntu 24.04. Use at your own risk and read a script before you run it.
 

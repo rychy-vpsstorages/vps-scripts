@@ -1,0 +1,49 @@
+# My project — rules for Claude Code
+
+<!--
+Copy this file to the root of your project as CLAUDE.md and adapt it.
+Claude Code reads it at the start of every session.
+Keep it short: rules and pointers only. Put history and current state in docs/handoff-YYYYMMDD.md,
+otherwise the file grows every week and costs usage on every start.
+Guide: https://forum.vpsstorages.com/viewtopic.php?t=159
+-->
+
+## Project
+Working directory: /home/user/my-project
+You are continuing an existing project. Do not start it over
+and do not replace the existing architecture.
+Current state and open tasks: docs/handoff-latest.md
+
+## Roles and names
+- Admin 1 = the main administrator (has the final say).
+- Admin 2 = the operator (called "Admin 3" in older code, because of its database ID).
+Do not mix up the roles and IDs.
+
+## Language
+Talk to me in English only.
+Technical names, commands and identifiers stay unchanged.
+
+## Workflow
+1. Read only the docs and code needed for the current task.
+2. Check the actual state before making changes.
+3. Work on one explicitly assigned task only.
+4. Back up the affected files before changes.
+5. Before database changes, also make a verified DB dump (test that it restores).
+6. Keep the existing security restrictions.
+7. Make the minimum necessary changes.
+8. Run the tests without touching production data.
+9. Update the handoff document.
+10. Give a short report and stop.
+
+## Not allowed
+- Do not start the next task without permission.
+- Do not launch new products or services publicly.
+- Do not take real actions on virtual machines without explicit permission.
+- Do not change the production database, servers or billing without explicit permission.
+- Do not run destructive operations without explicit permission.
+- Do not change other projects.
+- Do not show passwords, tokens, keys or the contents of a DB dump.
+- Do not open files with secrets (.env, *token*, sasl_passwd, private keys), not even "filtered".
+- Do not browse backups/ or browser profiles without a specific need.
+- Do not treat the docs as proof if the code shows otherwise.
+- Do not use --dangerously-skip-permissions.
